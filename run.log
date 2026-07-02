@@ -1,0 +1,14 @@
+2026-07-02 00:51:19,459 - INFO - Job started
+2026-07-02 00:51:19,463 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-07-02 00:51:19,533 - INFO - Rows loaded: 10000
+2026-07-02 00:51:19,534 - INFO - Calculating rolling mean
+2026-07-02 00:51:19,550 - INFO - Generating signals
+2026-07-02 00:51:19,559 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 99, 'seed': 42, 'status': 'success'}
+2026-07-02 00:51:19,560 - INFO - Job completed successfully
+2026-07-02 00:55:11,921 - INFO - Job started
+2026-07-02 00:55:11,922 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-07-02 00:55:11,984 - INFO - Rows loaded: 10000
+2026-07-02 00:55:11,984 - INFO - Calculating rolling mean
+2026-07-02 00:55:12,307 - INFO - Generating signals
+2026-07-02 00:55:12,310 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 387, 'seed': 42, 'status': 'success'}
+2026-07-02 00:55:12,310 - INFO - Job completed successfully
